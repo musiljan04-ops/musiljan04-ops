@@ -3,7 +3,7 @@
 ###
 
 <p data-importer="text" align="left">💻 I'm Jan, a Web Developer building clean, user-friendly websites.
-<br>👉 Check out <a href="musiljan04-ops.github.io/">my portfolio website</a></p>
+<br>👉 Check out <a href="https://musiljan04-ops.github.io/">my portfolio website</a></p>
 
 ###
 
